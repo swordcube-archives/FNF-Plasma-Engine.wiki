@@ -19,15 +19,14 @@ assets/your-mod/characters/your-character
 | canDance | Bool | true | If the Character dances. |
 | isPlayer | Bool | false | If the Character is a player.  |
 | singDuration | Float | 4 | How long the Character sings before returning to their idle animation. |
-| animTimer | Float | 0 | idk lmao |
-| holdTimer | Float | 0.0 | idk lmao |
-| specialAnim | Bool | false | idk lmao |
-| debugMode | Bool  | false | idk lmao |
-| cameraPosition | FlxPoint | idk lmao | idk lmao |
-| positionOffset | FlxPoint | idk lmao | idk lmao |
-| ogPosition | FlxPoint | idk lmao | idk lmao |
+| animTimer | Float | 0 | How long the Character stays on a special anim for. |
+| holdTimer | Float | 0.0 | How long a Character can stay on a singing pose for before going back to idle. |
+| specialAnim | Bool | false | Chooses whether or not the Character can do an animation that overrides singing animations. Set this before playing the animation and set animTimer to however long you want it to play for! |
+| debugMode | Bool  | false | This is for debugging stuff, You don't need to change this. |
+| cameraPosition | FlxPoint | (0, 0) | Change the camera position of the Character. |
+| positionOffset | FlxPoint | (0, 0) | Change the general position offset of the Character. |
 | healthBarColor | FlxColor | FlxColor.BLACK | The color of your Character's healthbar. |
-| trail | FlxTrail | null | idk lmao |
+| trail | FlxTrail | null | Gives your Character a trail like Spirit in Thorns. |
 
 ## Icons Information
 - WIP
