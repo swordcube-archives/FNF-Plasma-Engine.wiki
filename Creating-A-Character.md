@@ -29,13 +29,48 @@ assets/your-mod/characters/your-character
 | trail | FlxTrail | null | Gives your Character a trail like Spirit in Thorns. |
 
 ## Icons Information
-- WIP
+- You can place your icons either in
+- `assets/your-mod/images/icons` (name it anything i guess)
+- or
+- `assets/your-mod/characters/your-character` (name it icons.png here)
 
 ## Spritesheet Information
 - The `PNG` and `XML` needs to be named `spritesheet`
-- WIP
 
 ## Example Script
-```
-codeblock wip
+```haxe
+function create() {
+    character.frames = FNFAssets.getCharacterSparrow(character.curCharacter);
+    character.isPlayer = true;
+
+    character.healthIcon = "bf";
+    character.healthBarColor = FlxColor.fromString("#31B0D1");
+
+    character.animation.addByPrefix('idle', 'BF idle dance', 24, false);
+    character.animation.addByPrefix('singUP', 'BF NOTE UP0', 24, false);
+    character.animation.addByPrefix('singLEFT', 'BF NOTE LEFT0', 24, false);
+    character.animation.addByPrefix('singRIGHT', 'BF NOTE RIGHT0', 24, false);
+    character.animation.addByPrefix('singDOWN', 'BF NOTE DOWN0', 24, false);
+    character.animation.addByPrefix('singUPmiss', 'BF NOTE UP MISS', 24, false);
+    character.animation.addByPrefix('singLEFTmiss', 'BF NOTE LEFT MISS', 24, false);
+    character.animation.addByPrefix('singRIGHTmiss', 'BF NOTE RIGHT MISS', 24, false);
+    character.animation.addByPrefix('singDOWNmiss', 'BF NOTE DOWN MISS', 24, false);
+    character.animation.addByPrefix('hey', 'BF HEY!!', 24, false);
+
+    character.setOffset('idle', -5);
+    character.setOffset("singUP", -29, 27);
+    character.setOffset("singRIGHT", -38, -7);
+    character.setOffset("singLEFT", 12, -6);
+    character.setOffset("singDOWN", -10, -50);
+    character.setOffset("singUPmiss", -29, 27);
+    character.setOffset("singRIGHTmiss", -30, 21);
+    character.setOffset("singLEFTmiss", 12, 24);
+    character.setOffset("singDOWNmiss", -11, -19);
+    character.setOffset("hey", 7, 4);
+
+    character.positionOffset.y += 350;
+    character.flipX = true;
+
+    character.dance();
+}
 ```
